@@ -1,0 +1,1 @@
+Currently the team is moderately quite small however we are growing, the main people working on the repository and website are users Bloodredwolf, Zeus
