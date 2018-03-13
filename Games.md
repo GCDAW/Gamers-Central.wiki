@@ -11,6 +11,6 @@
 * Space Engineers
 * GMod
 
-And the list go's on you may also se us playing online on these games or you can join us on our discord server and play with us.
+And the list goes on you may also see us playing online on these games or you can join us on our discord server and play with us.
 
 
