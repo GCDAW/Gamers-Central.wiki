@@ -1,1 +1,1 @@
-Currently the team is moderately quite small however we are growing, the main people working on the repository and website are users Bloodredwolf, Zeus
+Currently the team is moderately quite small however we are growing and are always looking for new members, the main people working on the repository and website are users _**Bloodredwolf**_, _**Zeus**_ and _**StablizdBlodd**_.
