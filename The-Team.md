@@ -1,3 +1,3 @@
-Currently the team is fairly small. However we are growing and are always looking for new members. The main people working on the repository and website are users, _**Bloodredwolf**_, _**Zeus**_**go_kart_boy**_and _**StablizdBlodd**_. Everyone in the team has a important job to keep the website flowing.
+Currently the team is fairly small. However we are growing and are always looking for new members. The main people working on the repository and website are users, _**Bloodredwolf**_, _**Zeus**_, _**go_kart_boy**_ and _**StablizdBlodd**_. Everyone in the team has a important job to keep the website flowing.
 ***
 If you are interested in joining the team we will happily check you out and see what you can do. If you are interested, email me at thegcdaw@gmail.com
